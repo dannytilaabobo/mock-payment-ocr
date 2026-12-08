@@ -1,5 +1,7 @@
 # Automated Payment PDF OCR Extractor (Sanitized Core Concept)
 
+> **All data is synthetic.** The sample receipt, bank name, BIC, transaction reference and amount in `parser.py` are invented for this demo. No real bank documents, client data or employer code are included.
+
 ## 📌 Context & Operational Mandate
 In high-volume global payment operations, processing unstructured documents (like remittance advices or swift receipts) manually is a significant source of operational risk, SLA breach, and human fatigue. 
 
@@ -9,7 +11,7 @@ This repository contains a **sanitized, non-proprietary simulation framework** o
 The pipeline utilizes targeted regular expression matching paired with a `pandas` compiler to dynamically extract the following critical operational metadata from raw text:
 - **Date:** Isolates processing dates for cutoff enforcement.
 - **Sender Bank:** Maps out originating clearing entities.
-- **SWIFT 8BIC:** Extracts routing identifiers for automated lookups.
+- **SWIFT BIC:** Extracts the BIC (8 or 11 characters; the sample uses an 11-character BIC) for automated lookups.
 - **Transaction Reference (Tran Ref):** Captures the unique system tracking key.
 - **Amount with Currency:** Segregates high-value fund units.
 - **Charges Fee:** Captures deduction rules for automated reconciliation.
@@ -21,4 +23,4 @@ The pipeline utilizes targeted regular expression matching paired with a `pandas
 
 ## 📈 Measurable Business Impact
 - **Efficiency:** Drastically reduces manual data extraction and multi-page form encoding time.
-- **Risk Mitigation:** Prevents data-entry typos on critical payment identifiers like the Transaction Reference and SWIFT 8BIC.
+- **Risk Mitigation:** Prevents data-entry typos on critical payment identifiers like the Transaction Reference and SWIFT BIC.

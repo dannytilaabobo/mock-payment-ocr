@@ -9,7 +9,7 @@ INTERNATIONAL TELEGRAPHIC TRANSFER RECEIPT (DUMMY REPORT)
 ============================================================
 DATE OF TRANSFER: 2026-07-03
 SENDER BANK NAME: GLOBAL CLEARING BANK MANILA
-SWIFT 8BIC ROUTING: GCBMYKLXXXX
+SWIFT BIC: GCBMYKLXXXX
 TRANSACTION REFERENCE NO: TRN-99482-XYZ103
 
 TRANSACTION DETAILS:
@@ -31,7 +31,7 @@ def extract_payment_metadata(raw_text):
     patterns = {
         'Date': r"DATE OF TRANSFER:\s*(.*)",
         'Sender_Bank': r"SENDER BANK NAME:\s*(.*)",
-        'SWIFT_8BIC': r"SWIFT 8BIC ROUTING:\s*(.*)",
+        'SWIFT_8BIC': r"SWIFT BIC:\s*(.*)",
         'Transaction_Ref': r"TRANSACTION REFERENCE NO:\s*(.*)",
         'Amount_With_Currency': r"TOTAL PRINCIPAL AMOUNT:\s*(.*)",
         'Charges_Fee': r"APPLICABLE CHARGES FEE:\s*(.*)"
