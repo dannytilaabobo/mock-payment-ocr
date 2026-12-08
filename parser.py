@@ -31,7 +31,7 @@ def extract_payment_metadata(raw_text):
     patterns = {
         'Date': r"DATE OF TRANSFER:\s*(.*)",
         'Sender_Bank': r"SENDER BANK NAME:\s*(.*)",
-        'SWIFT_8BIC': r"SWIFT BIC:\s*(.*)",
+        'SWIFT_BIC': r"SWIFT BIC:\s*(.*)",
         'Transaction_Ref': r"TRANSACTION REFERENCE NO:\s*(.*)",
         'Amount_With_Currency': r"TOTAL PRINCIPAL AMOUNT:\s*(.*)",
         'Charges_Fee': r"APPLICABLE CHARGES FEE:\s*(.*)"
